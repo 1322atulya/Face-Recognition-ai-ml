@@ -1,7 +1,5 @@
 streamlit
-deepface
-tensorflow
 opencv-python-headless
 numpy
 Pillow
-tf_keras
+fer
